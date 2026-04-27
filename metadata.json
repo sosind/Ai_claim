@@ -1,0 +1,6 @@
+{
+  "name": "ClaimScan AI",
+  "description": "Intelligent PDF complaint analysis and data extraction tool using Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
